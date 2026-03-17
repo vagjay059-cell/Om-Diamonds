@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cat-white",
+    "name": "White",
+    "slug": "white",
+    "is_enabled": true,
+    "meta_title": "White Diamonds | Classic Brilliant Diamonds",
+    "meta_description": "Explore our collection of colorless and near-colorless white diamonds.",
+    "hero_title": "Classic White Diamonds",
+    "hero_description": "The timeless choice for brilliance and fire.",
+    "diamond_count": 11
+  },
+  {
+    "id": "cat-fancy",
+    "name": "Fancy",
+    "slug": "fancy",
+    "is_enabled": true,
+    "meta_title": "Fancy Diamonds | Rare Colored Diamonds",
+    "meta_description": "Stunning fancy colored diamonds in yellow, pink, and more.",
+    "hero_title": "Fancy Colored Diamonds",
+    "hero_description": "Rare beauty in every hue.",
+    "diamond_count": 0
+  },
+  {
+    "id": "c06b91d8-14df-4f2f-bc4c-29d1ab450c85",
+    "name": "new",
+    "slug": "n",
+    "is_enabled": true,
+    "created_at": "2026-03-15T14:28:28.104Z",
+    "updated_at": "2026-03-15T14:28:28.104Z",
+    "meta_title": "",
+    "meta_description": "",
+    "hero_title": "",
+    "hero_description": "",
+    "diamond_count": 0
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "src": "/images/social/insta_1.png",
+    "alt": "Luxury diamond close-up"
+  },
+  {
+    "id": 2,
+    "src": "/images/social/insta_2.png",
+    "alt": "Loose diamond in luxury presentation"
+  },
+  {
+    "id": 3,
+    "src": "/images/social/insta_3.png",
+    "alt": "Cushion cut diamond"
+  },
+  {
+    "id": 4,
+    "src": "/images/social/insta_4.png",
+    "alt": "Rare blue diamond"
+  },
+  {
+    "id": 5,
+    "src": "/images/social/insta_5.png",
+    "alt": "Luxury diamond collection"
+  },
+  {
+    "id": 6,
+    "src": "/images/social/insta_6.png",
+    "alt": "Precision-cut diamond display"
+  }
+]

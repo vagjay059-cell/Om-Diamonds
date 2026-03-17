@@ -1,0 +1,620 @@
+/* ── Google Fonts — must be first @import ── */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  /* ── Luxury Blue & White Palette ── */
+  --color-ivory: #F4F7FB;
+  --color-ivory-50: #F9FBFD;
+  --color-ivory-100: #EDF2F8;
+  --color-obsidian: #0B1F3A;
+  --color-obsidian-800: #112847;
+  --color-obsidian-700: #1A3558;
+  --color-obsidian-600: #244268;
+  --color-platinum: #D0DCE9;
+  --color-platinum-600: #7A95B0;
+  --color-platinum-400: #9BB2C8;
+  --color-blush: #1A5FC8;
+  --color-blush-light: #3B77D8;
+  --color-blush-dark: #1249A4;
+  --color-velvet: #071628;
+
+  /* ── Typography ── */
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* ── Shadows ── */
+  --shadow-luxury: 0 4px 24px -2px rgba(11,31,58,0.10), 0 1px 6px rgba(11,31,58,0.05);
+  --shadow-luxury-lg: 0 12px 48px -8px rgba(11,31,58,0.18), 0 4px 16px rgba(11,31,58,0.08);
+  --shadow-card: 0 2px 16px rgba(26,95,200,0.12);
+
+  /* ── Transitions ── */
+  --ease-luxury: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* ── Header Heights (Default Mobile) ── */
+  --header-announcement-h: 28px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-announcement-h: 40px;
+  }
+}
+
+/* ── Base Resets ── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-obsidian);
+  line-height: 1.6;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* ── Navbar icon buttons ── */
+.icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-obsidian);
+  transition: color 0.2s;
+  position: relative;
+}
+.icon-btn:hover { color: var(--color-blush); }
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: var(--color-blush);
+  color: white;
+  font-size: 0.6rem;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+}
+
+/* ── Footer social icons ── */
+.footer-social {
+  color: var(--color-platinum-600);
+  transition: color 0.2s;
+}
+.footer-social:hover { color: var(--color-blush); }
+
+/* ── Radix Slider ── */
+[data-radix-slider-track] {
+  position: relative; display: block;
+  width: 100%; height: 3px;
+  background: var(--color-platinum);
+  border-radius: 9999px;
+}
+[data-radix-slider-range] {
+  position: absolute; height: 100%;
+  background: var(--color-blush);
+  border-radius: 9999px;
+}
+[data-radix-slider-thumb] {
+  display: block; width: 16px; height: 16px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid var(--color-blush);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  cursor: grab;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+[data-radix-slider-thumb]:hover { box-shadow: 0 0 0 4px rgba(197,168,130,0.2); }
+
+/* ── Luxury Typography Utilities ── */
+.font-serif { font-family: var(--font-serif); }
+.font-sans  { font-family: var(--font-sans); }
+
+/* ── Custom Scrollbar ── */
+::-webkit-scrollbar          { width: 6px; height: 6px; }
+::-webkit-scrollbar-track    { background: var(--color-ivory-100); }
+::-webkit-scrollbar-thumb    { background: var(--color-platinum-600); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-blush); }
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* ── Utility classes ── */
+.container-luxury {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .container-luxury {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* ── Diamond shimmer skeleton ── */
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position: 600px 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-platinum) 25%, var(--color-ivory) 50%, var(--color-platinum) 75%);
+  background-size: 600px 100%;
+  animation: shimmer 1.4s infinite linear;
+  border-radius: 4px;
+}
+
+/* ── Price Tag ── */
+.price-tag {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-obsidian);
+}
+
+/* ── Custom Scrollbar ── */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-platinum);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--color-platinum-600);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ── Announcement Bar ── */
+.announcement-bar {
+  background-color: #0b1f3a;
+  color: var(--color-ivory);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.25em; /* Premium character spacing */
+  text-transform: uppercase;
+  height: var(--header-announcement-h, 40px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 767px) {
+  .announcement-bar {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+  }
+}
+
+.marquee-container {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+}
+
+.sticky-header-container {
+  position: sticky;
+  top: calc(-1 * var(--header-announcement-h));
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: var(--color-ivory); /* Match Navbar base background */
+}
+
+.marquee-content {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  animation: marquee-infinite 80s linear infinite; /* Ultra-slow for maximum readability */
+  will-change: transform;
+}
+
+@keyframes marquee-infinite {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.marquee-dot {
+  font-size: 1.2rem;
+  color: var(--color-ivory);
+  opacity: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4rem; /* Generous equal spacing on both sides */
+  position: relative;
+  top: -1px; /* Precise vertical centering with caps */
+}
+
+
+/* ── Hero Section ── */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center; /* For vertical centering */
+  overflow: hidden;
+  margin-top: -140px; /* Negative margin as requested */
+  padding-top: 140px; /* Adjust padding to compensate for negative margin and center content */
+  padding-bottom: 2rem; /* Example padding, adjust as needed */
+}
+
+/* ── Luxury Button Base ── */
+.btn-luxury {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.875rem 2rem;
+  border-radius: 2px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  outline: none;
+  border: 1.5px solid transparent;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--color-obsidian);
+  color: var(--color-ivory);
+  border-color: var(--color-obsidian);
+}
+.btn-primary:hover {
+  background: var(--color-blush);
+  border-color: var(--color-blush);
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(26,95,200,0.25);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-obsidian);
+  border-color: var(--color-obsidian);
+}
+.btn-outline:hover {
+  background: var(--color-obsidian);
+  color: var(--color-ivory);
+  transform: translateY(-2px);
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--color-ivory);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+.btn-outline-white:hover {
+  background: var(--color-ivory);
+  color: var(--color-obsidian);
+  border-color: var(--color-ivory);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: var(--color-blush);
+  color: #ffffff;
+  border-color: var(--color-blush);
+}
+.btn-gold:hover {
+  background: var(--color-blush-dark);
+  box-shadow: 0 10px 30px rgba(26,95,200,0.3);
+  transform: translateY(-2px);
+}
+
+/* ── Input base ── */
+.input-luxury {
+  background: white;
+  border: 1.5px solid var(--color-platinum);
+  border-radius: 2px;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--color-obsidian);
+  width: 100%;
+  transition: border-color 0.2s ease;
+  outline: none;
+}
+.input-luxury:focus {
+  border-color: var(--color-blush);
+  box-shadow: 0 0 0 3px rgba(197,168,130,0.12);
+}
+
+/* ── Diamond card ── */
+.diamond-card {
+  background: white;
+  border: 1px solid var(--color-platinum);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: all 0.3s var(--ease-luxury);
+}
+.diamond-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-luxury-lg);
+  border-color: var(--color-blush-light);
+}
+
+/* ── Section utilities ── */
+.section-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-blush);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .section-eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 0.4em;
+  }
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 2rem; /* text-3xl-ish */
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--color-obsidian);
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3rem; /* text-5xl-ish */
+  }
+}
+
+.section-subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-platinum-600);
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+@media (min-width: 768px) {
+  .section-subtitle {
+    font-size: 0.875rem;
+    line-height: 1.7;
+  }
+}
+
+/* ── Standardized Page Hero ── */
+.page-hero {
+  background-color: var(--color-obsidian);
+  color: var(--color-ivory);
+  padding: 4rem 0; /* py-16 */
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-family: var(--font-serif);
+  font-size: 2.25rem; /* text-3xl */
+  font-weight: 300;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.page-hero .section-eyebrow {
+  color: var(--color-blush);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.page-hero .hero-description {
+  color: var(--color-platinum-600);
+  max-width: 32rem; /* max-w-xl */
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.875rem; /* text-sm */
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .page-hero {
+    padding: 6rem 0; /* py-24 */
+    text-align: left;
+  }
+  
+  .page-hero h1 {
+    font-size: 3.75rem; /* text-6xl-ish */
+  }
+
+  .page-hero .hero-description {
+    margin-left: 0;
+    font-size: 1rem;
+  }
+}
+
+/* ── Zero-Flicker Loading Suppression ── */
+html.loading-brand .sticky-header-container,
+html.loading-brand footer,
+html.loading-brand main {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+/* Ensure the loader itself is always visible regardless of suppression */
+.luxury-loader-overlay {
+  z-index: 100000 !important;
+}
+/* ── Blog / Education Typography ── */
+.prose-luxury {
+  max-width: none;
+}
+.prose-luxury h2 { 
+  font-family: var(--font-serif); 
+  font-size: 2.75rem; 
+  font-weight: 300; 
+  margin-top: 5rem; 
+  margin-bottom: 2rem; 
+  color: var(--color-obsidian); 
+  letter-spacing: -0.02em;
+  scroll-margin-top: 120px;
+}
+.prose-luxury h3 { 
+  font-family: var(--font-serif); 
+  font-size: 2rem; 
+  font-weight: 300; 
+  margin-top: 3.5rem; 
+  margin-bottom: 1.5rem; 
+  color: var(--color-obsidian); 
+  scroll-margin-top: 120px;
+}
+.prose-luxury p { 
+  font-size: 1.25rem; 
+  line-height: 1.9; 
+  color: var(--color-obsidian-700); 
+  margin-bottom: 2.5rem; 
+  letter-spacing: -0.01em; 
+}
+.prose-luxury .drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 5.5rem;
+  line-height: 0.8;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  color: var(--color-blush);
+  font-weight: 300;
+}
+.prose-luxury ul { 
+  list-style-type: none; 
+  padding: 0; 
+  margin: 3rem 0; 
+}
+.prose-luxury ul li { 
+  position: relative; 
+  padding-left: 2.5rem; 
+  margin-bottom: 1.5rem; 
+  font-size: 1.15rem;
+  color: var(--color-obsidian-700); 
+  line-height: 1.8;
+}
+.prose-luxury ul li::before { 
+  content: ""; 
+  position: absolute; 
+  left: 0; 
+  top: 0.9rem; 
+  width: 1.25rem; 
+  height: 1px; 
+  background: var(--color-blush); 
+}
+.prose-luxury blockquote { 
+  font-family: var(--font-serif); 
+  font-size: 2.5rem; 
+  font-style: italic; 
+  border: none; 
+  padding: 5rem 2rem; 
+  margin: 5rem 0; 
+  text-align: center; 
+  color: var(--color-obsidian); 
+  position: relative; 
+  background: var(--color-ivory-50);
+  border-radius: 2px;
+  line-height: 1.4;
+}
+.prose-luxury blockquote::before { 
+  content: "“"; 
+  position: absolute; 
+  top: 1rem; 
+  left: 50%; 
+  transform: translate(-50%, 0); 
+  font-size: 6rem; 
+  color: var(--color-blush); 
+  opacity: 0.1; 
+}
+.prose-luxury img {
+  border-radius: 4px;
+  margin: 4rem auto;
+  box-shadow: var(--shadow-luxury);
+}
+.prose-luxury table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 3rem 0;
+  font-size: 0.95rem;
+}
+.prose-luxury th {
+  background: var(--color-ivory);
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  border-bottom: 2px solid var(--color-platinum);
+}
+.prose-luxury td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-platinum);
+}
+
+/* ── Luxury Link Styling ── */
+.prose-luxury a {
+  color: var(--color-obsidian);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-blush-200);
+  transition: all 0.3s ease;
+}
+
+.prose-luxury a:hover {
+  color: var(--color-blush);
+  border-bottom-color: var(--color-blush);
+  background: var(--color-blush-50);
+}
+
+.shadow-luxury-card {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+}
+
+.group:hover .shadow-luxury-card {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.08);
+}

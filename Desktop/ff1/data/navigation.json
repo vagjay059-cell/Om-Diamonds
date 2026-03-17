@@ -1,0 +1,32 @@
+{
+  "announcementMessages": [
+    "Free Worldwide Shipping on All Diamonds",
+    "Free 30-Day Returns · No Questions Asked",
+    "Lifetime Warranty on Every Stone"
+  ],
+  "logo": "/images/Logo/LOGO.png",
+  "links": [
+    {
+      "label": "Diamonds",
+      "href": "/diamonds",
+      "mega": [
+        {
+          "label": "White",
+          "href": "/diamonds/category/white"
+        },
+        {
+          "label": "new",
+          "href": "/diamonds/category/n"
+        }
+      ]
+    },
+    {
+      "label": "Education",
+      "href": "/education"
+    },
+    {
+      "label": "About Us",
+      "href": "/about"
+    }
+  ]
+}

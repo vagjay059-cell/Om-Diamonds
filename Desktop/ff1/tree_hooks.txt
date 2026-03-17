@@ -1,0 +1,13 @@
+Folder PATH listing
+Volume serial number is 000000D1 DE7B:12F7
+C:\USERS\ADMIN\DESKTOP\FF\HOOKS
+    useFAQs.ts
+    useFooter.ts
+    useHero.ts
+    useNavigation.ts
+    useReviews.ts
+    useShapes.ts
+    useSocial.ts
+    
+No subfolders exist 
+

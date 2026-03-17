@@ -1,0 +1,145 @@
+Folder PATH listing
+Volume serial number is 00000053 DE7B:12F7
+C:\USERS\ADMIN\DESKTOP\FF\APP
+|   favicon.ico
+|   layout.tsx
+|   
++---(store)
+|   |   page.tsx
+|   |   
+|   +---cart
+|   |       page.tsx
+|   |       
+|   +---checkout
+|   |       page.tsx
+|   |       
+|   +---diamonds
+|   |   |   page.tsx
+|   |   |   
+|   |   \---[id]
+|   |           page.tsx
+|   |           
+|   +---education
+|   |   |   page.tsx
+|   |   |   
+|   |   +---4cs
+|   |   |       page.tsx
+|   |   |       
+|   |   +---buying-guide
+|   |   |       page.tsx
+|   |   |       
+|   |   +---certification
+|   |   |       page.tsx
+|   |   |       
+|   |   \---shapes
+|   |           page.tsx
+|   |           
+|   +---login
+|   |       page.tsx
+|   |       
+|   +---register
+|   |       page.tsx
+|   |       
+|   \---wishlist
+|           page.tsx
+|           
++---admin
+|   |   layout.tsx
+|   |   page.tsx
+|   |   
+|   +---articles
+|   +---content
+|   +---customers
+|   |       page.tsx
+|   |       
+|   +---diamonds
+|   |   |   page.tsx
+|   |   |   
+|   |   +---new
+|   |   |       page.tsx
+|   |   |       
+|   |   \---[id]
+|   +---education
+|   +---faqs
+|   +---homepage
+|   |   |   page.tsx
+|   |   |   
+|   |   +---education
+|   |   |       page.tsx
+|   |   |       
+|   |   +---featured
+|   |   |       page.tsx
+|   |   |       
+|   |   +---footer
+|   |   |       page.tsx
+|   |   |       
+|   |   +---header
+|   |   |       page.tsx
+|   |   |       
+|   |   +---hero
+|   |   |       page.tsx
+|   |   |       
+|   |   +---reviews
+|   |   |       page.tsx
+|   |   |       
+|   |   +---shapes
+|   |   |       page.tsx
+|   |   |       
+|   |   +---social
+|   |   |       page.tsx
+|   |   |       
+|   |   \---trust-faq
+|   |           page.tsx
+|   |           
+|   +---media
+|   +---orders
+|   |       page.tsx
+|   |       
+|   +---settings
+|   +---testimonials
+|   \---users
+\---api
+    +---admin
+    |   +---articles
+    |   |   \---[id]
+    |   +---diamonds
+    |   |   \---[id]
+    |   +---education
+    |   |       route.ts
+    |   |       
+    |   +---faqs
+    |   |   |   route.ts
+    |   |   |   
+    |   |   \---[id]
+    |   +---featured-diamonds
+    |   +---footer
+    |   |       route.ts
+    |   |       
+    |   +---hero
+    |   |       route.ts
+    |   |       
+    |   +---hero-slides
+    |   |   \---[id]
+    |   +---media
+    |   |   \---[id]
+    |   +---navigation
+    |   |       route.ts
+    |   |       
+    |   +---reviews
+    |   |   |   route.ts
+    |   |   |   
+    |   |   \---[id]
+    |   +---settings
+    |   +---shapes
+    |   |       route.ts
+    |   |       
+    |   +---social
+    |   |       route.ts
+    |   |       
+    |   +---trust
+    |   |       route.ts
+    |   |       
+    |   \---upload
+    \---upload
+            route.ts
+            

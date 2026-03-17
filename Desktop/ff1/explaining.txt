@@ -1,0 +1,115 @@
+# PROJECT EXPLANATION: LUXURY DIAMOND ECOMMERCE (ff)
+
+This project is a high-end, modern ecommerce platform dedicated to selling loose natural diamonds. It emphasizes a premium user experience, intricate filtering, and trust-building through detailed diamond information and comparisons.
+
+## 🚀 Technology Stack
+
+- **Framework**: Next.js 15+ (App Router)
+- **Styling**: Tailwind CSS 4.0 (Modern, utility-first CSS)
+- **Backend / Database**: Supabase (PostgreSQL, Authentication, Storage)
+- **State Management**: Zustand (Lightweight, reactive state handling)
+- **Animations**: Framer Motion (Smooth, premium transitions)
+- **UI Components**: Shadcn UI (Radix UI primitives for accessible, beautiful components)
+- **Forms & Validation**: React Hook Form + Zod
+- **Icons**: Lucide React
+
+---
+
+## 📁 Detailed File-by-File Breakdown
+
+### 🛠 Root Configuration
+- `package.json`: Manages project dependencies (React, Next.js, Radix UI, etc.) and scripts (dev, build, start).
+- `tsconfig.json`: Configuration for TypeScript compiler.
+- `next.config.ts`: Custom settings for the Next.js framework.
+- `tailwind.config.ts`: (Usually implicit in v4 but might exist) Configuration for Tailwind CSS styles.
+- `eslint.config.mjs`: Rules for identifying and reporting patterns in JavaScript/TypeScript code (Linting).
+- `.env.local.example`: A template for environment variables (Supabase keys, API URLs).
+- `README.md`: Basic instructions for getting started with the project.
+
+### 🌐 App Router (`src/app`)
+*This directory defines the routes and layouts of the application.*
+
+- `layout.tsx`: The root layout shared across all pages; contains the HTML structure, global fonts, and Navbar/Footer.
+- `page.tsx`: The main **Homepage**.
+- `globals.css`: Global CSS styles and Tailwind @theme definitions.
+- `favicon.ico`: The small icon displayed in the browser tab.
+
+#### `/admin` (Management Area)
+- `admin/layout.tsx`: Specialized layout for the admin dashboard.
+- `admin/page.tsx`: **Admin Dashboard Overview**.
+- `admin/customers/page.tsx`: Management of user/customer accounts.
+- `admin/diamonds/page.tsx`: Inventory management for diamonds.
+- `admin/diamonds/new/page.tsx`: Interface to add new diamonds to the database.
+- `admin/education/page.tsx`: Management of education content (4Cs, etc.).
+- `admin/homepage/page.tsx`: Tools to edit homepage content (hero images, featured sections).
+- `admin/orders/page.tsx`: Tracking and managing customer orders.
+
+#### `/api` (Backend Routes)
+- `api/upload/route.ts`: Server-side logic for handling file/image uploads to Supabase storage.
+
+#### `/diamonds` (Product Discovery)
+- `diamonds/page.tsx`: **Diamond Listing Page** with filters and sorting.
+- `diamonds/[id]/page.tsx`: **Product Detail Page** for a single diamond (dynamic route).
+
+#### `/education` (Resources)
+- `education/page.tsx`: Overview of diamond education.
+- `education/4cs/page.tsx`: Detailed guide on Color, Clarity, Cut, and Carat.
+- `education/buying-guide/page.tsx`: General advice for diamond buyers.
+- `education/certification/page.tsx`: Information on diamond labs (GIA, IGI, etc.).
+- `education/shapes/page.tsx`: Guide to various diamond shapes.
+
+#### `/auth & Misc`
+- `login/page.tsx`: User sign-in page.
+- `register/page.tsx`: User account creation page.
+- `cart/page.tsx`: Shopping cart overview.
+- `checkout/page.tsx`: Secure checkout and payment flow.
+- `wishlist/page.tsx`: User's saved/favorite diamonds.
+
+### 🧩 Components (`src/components`)
+*Reusable blocks of code for building the UI.*
+
+#### `/layout` (Global UI)
+- `Navbar.tsx`: Main navigation bar with search and cart icons.
+- `Footer.tsx`: Site footer with links and social media.
+- `AnnouncementBar.tsx`: Promotional banner at the very top of the page.
+
+#### `/home` (Homepage Sections)
+- `HeroSection.tsx`: The top "hero" area with large banners.
+- `ShapesNav.tsx`: Visual selector for diamond shapes.
+- `FeaturedDiamonds.tsx`: Horizontal scroll or grid of top diamond picks.
+- `EducationSection.tsx`: Highlighted links to the education pages.
+- `EducationTeaser.tsx`: Short summary of the 4Cs on the homepage.
+- `TrustSection.tsx`: Badges and text emphasizing security and quality.
+- `ReviewsSection.tsx`: Customer testimonials (Client Stories).
+- `FAQSection.tsx`: Frequently asked questions accordion.
+
+#### `/diamonds` (Listing UI)
+- `SearchFilters.tsx`: Sidebar/Top bar with sliders and checkboxes for diamond specs.
+- `DiamondCard.tsx`: Individual item display in the grid.
+- `SortingBar.tsx`: Dropdown to sort by price, carat, etc.
+- `CompareBar.tsx`: Floating bar to manage items selected for comparison.
+- `CompareModal.tsx`: Popup window showing detailed comparison specs.
+
+#### `/product` (Detail UI)
+- `ImageZoomViewer.tsx`: High-resolution magnifier for diamond photos.
+- `SpecsTable.tsx`: Technical details list (Table of proportions, etc.).
+- `ProductActions.tsx`: "Add to Cart" and "Add to Wishlist" buttons.
+
+#### `/cart`
+- `CartDrawer.tsx`: Sliding sidebar showing current cart items.
+
+### ⚙ Backend & Utilities (`src/lib`, `src/store`, `src/types`)
+- `lib/utils.ts`: General helper functions (e.g., class name merging).
+- `lib/supabase/client.ts`: Connection setup for the Supabase client (Client-side).
+- `lib/supabase/server.ts`: Connection setup for the Supabase client (Server-side).
+- `store/store.ts`: Zustand global state (Cart items, Comparison list, UI toggles).
+- `types/diamond.ts`: TypeScript definitions for the Diamond data structure.
+
+### 🗄 Database (`supabase`)
+- `supabase/migrations/001_init_schema.sql`: SQL script to set up database tables and security rules.
+
+### 🖼 Assets (`public`)
+- `public/images/Logo/LOGO.png`: Company branding.
+- `public/images/shapes/`: Icons/Images for various diamond shapes (Round, Pear, etc.).
+- `public/images/home/ & education/`: Illustrative images used in sections and guides.
+- `public/uploads/`: Directory where user-uploaded images (e.g., for admin) are temporarily referenced.

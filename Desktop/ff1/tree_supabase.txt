@@ -1,0 +1,10 @@
+Folder PATH listing
+Volume serial number is 000000EA DE7B:12F7
+C:\USERS\ADMIN\DESKTOP\FF\SUPABASE
+|   client.ts
+|   middleware.ts
+|   server.ts
+|   
+\---migrations
+        001_init_schema.sql
+        

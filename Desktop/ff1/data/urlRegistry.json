@@ -1,0 +1,581 @@
+[
+  {
+    "slug": "/",
+    "type": "static",
+    "entityId": "homepage",
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-14T22:01:24.389Z",
+    "seoTitle": "OM Diamonds - Premium Luxury Diamonds",
+    "seoDescription": "Custom description for testing overrides.",
+    "isModified": true
+  },
+  {
+    "slug": "/diamonds",
+    "type": "static",
+    "entityId": "diamonds-listing",
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/round-diamonds",
+    "type": "category",
+    "entityId": "round",
+    "meta": {
+      "shape": "round"
+    },
+    "status": "redirected",
+    "redirectTarget": "/diamonds/super-round-diamonds",
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-14T22:02:44.015Z",
+    "isModified": true
+  },
+  {
+    "slug": "/diamonds/oval-diamonds",
+    "type": "category",
+    "entityId": "oval",
+    "meta": {
+      "shape": "oval"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/cushion-diamonds",
+    "type": "category",
+    "entityId": "cushion",
+    "meta": {
+      "shape": "cushion"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/emerald-diamonds",
+    "type": "category",
+    "entityId": "emerald",
+    "meta": {
+      "shape": "emerald"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/pear-diamonds",
+    "type": "category",
+    "entityId": "pear",
+    "meta": {
+      "shape": "pear"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/princess-diamonds",
+    "type": "category",
+    "entityId": "princess",
+    "meta": {
+      "shape": "princess"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/radiant-diamonds",
+    "type": "category",
+    "entityId": "radiant",
+    "meta": {
+      "shape": "radiant"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/asscher-diamonds",
+    "type": "category",
+    "entityId": "asscher",
+    "meta": {
+      "shape": "asscher"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/marquise-diamonds",
+    "type": "category",
+    "entityId": "marquise",
+    "meta": {
+      "shape": "marquise"
+    },
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/education",
+    "type": "static",
+    "entityId": "education-hub",
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T00:00:00.000Z",
+    "updatedAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "slug": "/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "type": "product",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "createdAt": "2026-03-14T21:52:04.725Z",
+    "updatedAt": "2026-03-14T22:09:34.961Z",
+    "redirectTarget": null
+  },
+  {
+    "slug": "/diamonds/6",
+    "type": "product",
+    "entityId": "6",
+    "status": "active",
+    "createdAt": "2026-03-14T21:52:58.407Z",
+    "updatedAt": "2026-03-14T21:52:58.407Z"
+  },
+  {
+    "slug": "/diamonds/fancy-diamond",
+    "type": "product",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "createdAt": "2026-03-14T21:59:40.240Z",
+    "updatedAt": "2026-03-14T21:59:40.240Z"
+  },
+  {
+    "slug": "/diamonds/111",
+    "type": "product",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "createdAt": "2026-03-14T22:02:21.514Z",
+    "updatedAt": "2026-03-15T14:40:49.939Z",
+    "redirectTarget": null
+  },
+  {
+    "slug": "/diamonds/super-round-diamonds",
+    "type": "category",
+    "entityId": "round",
+    "meta": {
+      "shape": "round"
+    },
+    "status": "active",
+    "createdAt": "2026-03-14T22:02:44.018Z",
+    "updatedAt": "2026-03-14T22:02:44.018Z"
+  },
+  {
+    "slug": "/diamonds/b183acc5-ec4d-4107-a22e-f973f9f62e54",
+    "type": "product",
+    "entityId": "b183acc5-ec4d-4107-a22e-f973f9f62e54",
+    "status": "redirected",
+    "createdAt": "2026-03-15T13:30:49.275Z",
+    "updatedAt": "2026-03-15T14:35:19.433Z",
+    "redirectTarget": "/diamonds/www",
+    "isModified": true
+  },
+  {
+    "slug": "/diamonds/type/natural",
+    "type": "category",
+    "entityId": "type-natural",
+    "status": "active",
+    "createdAt": "2026-03-15T14:29:15.369Z",
+    "updatedAt": "2026-03-15T14:29:15.369Z"
+  },
+  {
+    "slug": "/diamonds/category/n",
+    "type": "category",
+    "entityId": "c06b91d8-14df-4f2f-bc4c-29d1ab450c85",
+    "status": "active",
+    "createdAt": "2026-03-15T14:30:09.466Z",
+    "updatedAt": "2026-03-15T14:30:09.466Z"
+  },
+  {
+    "slug": "/diamonds/category/white",
+    "type": "category",
+    "entityId": "cat-white",
+    "status": "active",
+    "createdAt": "2026-03-15T14:30:16.095Z",
+    "updatedAt": "2026-03-15T14:39:47.519Z",
+    "redirectTarget": null
+  },
+  {
+    "slug": "/diamonds/category/white1",
+    "type": "category",
+    "entityId": "cat-white",
+    "status": "active",
+    "createdAt": "2026-03-15T14:31:21.233Z",
+    "updatedAt": "2026-03-15T14:31:21.233Z"
+  },
+  {
+    "slug": "/diamonds/www",
+    "type": "product",
+    "entityId": "b183acc5-ec4d-4107-a22e-f973f9f62e54",
+    "status": "active",
+    "createdAt": "2026-03-15T14:35:19.434Z",
+    "updatedAt": "2026-03-15T14:35:19.434Z"
+  },
+  {
+    "slug": "/diamonds/wwas",
+    "type": "product",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "createdAt": "2026-03-15T14:35:43.510Z",
+    "updatedAt": "2026-03-15T14:35:43.511Z"
+  },
+  {
+    "slug": "/diamonds/category/111",
+    "type": "category",
+    "entityId": "cat-white",
+    "status": "active",
+    "createdAt": "2026-03-15T14:37:43.974Z",
+    "updatedAt": "2026-03-15T14:37:43.974Z"
+  },
+  {
+    "slug": "/diamonds/category/white2",
+    "type": "category",
+    "entityId": "cat-white",
+    "status": "active",
+    "redirectTarget": null,
+    "createdAt": "2026-03-15T14:42:04.015Z",
+    "updatedAt": "2026-03-15T14:43:45.969Z"
+  },
+  {
+    "slug": "/diamonds/222",
+    "type": "product",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "redirected",
+    "redirectTarget": "/diamonds/111",
+    "createdAt": "2026-03-15T14:43:09.251Z",
+    "updatedAt": "2026-03-15T14:43:09.251Z",
+    "isModified": true
+  },
+  {
+    "slug": "/diamonds/tag/hiii",
+    "type": "category",
+    "entityId": "f2dce3e7-1eb0-406a-855e-997b0e290f20",
+    "status": "active",
+    "createdAt": "2026-03-15T16:01:36.406Z",
+    "updatedAt": "2026-03-15T16:01:36.406Z"
+  },
+  {
+    "slug": "/diamonds/tag/wwww",
+    "type": "category",
+    "entityId": "c32a086f-b96e-46ed-a8c4-ab15ffb5615d",
+    "status": "active",
+    "createdAt": "2026-03-15T16:01:42.258Z",
+    "updatedAt": "2026-03-15T16:01:42.258Z"
+  },
+  {
+    "slug": "/diamonds/type/lab-grown",
+    "type": "category",
+    "entityId": "type-lab-grown",
+    "status": "active",
+    "createdAt": "2026-03-15T16:53:19.178Z",
+    "updatedAt": "2026-03-15T16:53:19.179Z"
+  },
+  {
+    "slug": "/diamonds/category/fancy",
+    "type": "category",
+    "entityId": "cat-fancy",
+    "status": "active",
+    "createdAt": "2026-03-15T16:53:19.180Z",
+    "updatedAt": "2026-03-15T16:53:19.180Z"
+  },
+  {
+    "slug": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773595478780-Whisk_5c9d561944263888d604110267b274a6eg.png",
+    "type": "media",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "meta": {
+      "alt": "11124",
+      "isPrimary": "true"
+    },
+    "createdAt": "2026-03-15T17:24:54.896Z",
+    "updatedAt": "2026-03-15T17:24:54.896Z"
+  },
+  {
+    "slug": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773596696793-Whisk_5c9d561944263888d604110267b274a6eg.png",
+    "type": "media",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "meta": {
+      "filename": "Whisk_5c9d561944263888d604110267b274a6eg.png"
+    },
+    "createdAt": "2026-03-15T17:44:56.801Z",
+    "updatedAt": "2026-03-15T17:44:56.801Z"
+  },
+  {
+    "slug": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773596697016-Whisk_6e28f6bea98e992a23e491de26262171dr.jpeg",
+    "type": "media",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "meta": {
+      "filename": "Whisk_6e28f6bea98e992a23e491de26262171dr.jpeg"
+    },
+    "createdAt": "2026-03-15T17:44:57.019Z",
+    "updatedAt": "2026-03-15T17:44:57.019Z"
+  },
+  {
+    "slug": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773596697071-Whisk_c17fbf40526249880c3477c16092159fdr.jpeg",
+    "type": "media",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "meta": {
+      "filename": "Whisk_c17fbf40526249880c3477c16092159fdr.jpeg"
+    },
+    "createdAt": "2026-03-15T17:44:57.077Z",
+    "updatedAt": "2026-03-15T17:44:57.077Z"
+  },
+  {
+    "slug": "/uploads/diamonds/6/1773596856170-Whisk_9169f280a291ced9dea4ae0507aad522dr.jpeg",
+    "type": "media",
+    "entityId": "6",
+    "status": "active",
+    "meta": {
+      "filename": "Whisk_9169f280a291ced9dea4ae0507aad522dr.jpeg"
+    },
+    "createdAt": "2026-03-15T17:47:36.172Z",
+    "updatedAt": "2026-03-15T17:47:36.172Z"
+  },
+  {
+    "slug": "/diamonds/38c1d7d3-b64e-40ef-bb8c-5c2c051eb6d3",
+    "type": "product",
+    "entityId": "38c1d7d3-b64e-40ef-bb8c-5c2c051eb6d3",
+    "status": "active",
+    "createdAt": "2026-03-15T18:37:21.683Z",
+    "updatedAt": "2026-03-15T18:37:21.687Z"
+  },
+  {
+    "slug": "/diamonds/7",
+    "type": "product",
+    "entityId": "7",
+    "status": "active",
+    "createdAt": "2026-03-15T19:58:13.728Z",
+    "updatedAt": "2026-03-15T19:58:13.728Z"
+  },
+  {
+    "slug": "/diamonds/d947bfdb-1de6-4d1e-b97c-999021127acd",
+    "type": "product",
+    "entityId": "d947bfdb-1de6-4d1e-b97c-999021127acd",
+    "status": "active",
+    "createdAt": "2026-03-15T20:14:29.791Z",
+    "updatedAt": "2026-03-15T20:14:29.791Z"
+  },
+  {
+    "slug": "/diamonds/4",
+    "type": "product",
+    "entityId": "4",
+    "status": "active",
+    "createdAt": "2026-03-15T20:22:07.105Z",
+    "updatedAt": "2026-03-15T20:22:07.105Z"
+  },
+  {
+    "slug": "/diamonds/5",
+    "type": "product",
+    "entityId": "5",
+    "status": "active",
+    "createdAt": "2026-03-15T20:23:02.967Z",
+    "updatedAt": "2026-03-15T20:23:02.967Z"
+  },
+  {
+    "slug": "/diamonds/new1",
+    "type": "product",
+    "entityId": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "status": "active",
+    "createdAt": "2026-03-15T20:24:30.923Z",
+    "updatedAt": "2026-03-15T20:24:30.923Z"
+  },
+  {
+    "slug": "/diamonds/hiiiii",
+    "type": "product",
+    "entityId": "9eecd6ba-722f-4f62-88bf-4e6c974ebb00",
+    "status": "active",
+    "createdAt": "2026-03-15T20:25:16.877Z",
+    "updatedAt": "2026-03-15T20:25:16.877Z"
+  },
+  {
+    "slug": "/diamonds/9eecd6ba-722f-4f62-88bf-4e6c974ebb00",
+    "type": "product",
+    "entityId": "9eecd6ba-722f-4f62-88bf-4e6c974ebb00",
+    "status": "active",
+    "createdAt": "2026-03-15T20:25:24.016Z",
+    "updatedAt": "2026-03-15T20:25:24.016Z"
+  },
+  {
+    "slug": "/diamonds/1-00-carat-round-diamond-d-color-fl-clarity",
+    "type": "product",
+    "entityId": "adcaa94a-c434-4ca1-a3b7-4a630790358a",
+    "status": "active",
+    "createdAt": "2026-03-15T20:32:10.846Z",
+    "updatedAt": "2026-03-15T20:32:10.846Z"
+  },
+  {
+    "slug": "/diamonds/adcaa94a-c434-4ca1-a3b7-4a630790358a",
+    "type": "product",
+    "entityId": "adcaa94a-c434-4ca1-a3b7-4a630790358a",
+    "status": "active",
+    "createdAt": "2026-03-15T20:32:21.714Z",
+    "updatedAt": "2026-03-15T20:32:21.714Z"
+  },
+  {
+    "slug": "https://nzdkuqanqxuqixsmkrrd.supabase.co/storage/v1/object/public/diamond-images/diamonds/adcaa94a-c434-4ca1-a3b7-4a630790358a/1773615805473-screencapture-localhost-3000-2026-03-14-16_34_06.png",
+    "type": "media",
+    "entityId": "adcaa94a-c434-4ca1-a3b7-4a630790358a",
+    "status": "active",
+    "meta": {
+      "filename": "screencapture-localhost-3000-2026-03-14-16_34_06.png"
+    },
+    "createdAt": "2026-03-15T23:03:32.038Z",
+    "updatedAt": "2026-03-15T23:03:32.038Z"
+  },
+  {
+    "slug": "/diamonds/shape/round",
+    "type": "category",
+    "entityId": "3dda788d-30f3-41fb-9966-4582db161346",
+    "status": "active",
+    "createdAt": "2026-03-16T00:42:47.435Z",
+    "updatedAt": "2026-03-16T00:42:47.435Z"
+  },
+  {
+    "slug": "/diamonds/shape/emerald",
+    "type": "category",
+    "entityId": "dc1aa9e5-62a0-4acb-8055-2857e3a12f67",
+    "status": "active",
+    "createdAt": "2026-03-16T00:43:21.836Z",
+    "updatedAt": "2026-03-16T00:43:21.836Z"
+  },
+  {
+    "slug": "/diamonds/shape/marquise",
+    "type": "category",
+    "entityId": "203ec0d2-f2a7-4d60-b603-d78b3df8bed4",
+    "status": "active",
+    "createdAt": "2026-03-16T00:43:36.755Z",
+    "updatedAt": "2026-03-16T00:43:36.755Z"
+  },
+  {
+    "slug": "/diamonds/shape/near",
+    "type": "category",
+    "entityId": "9e392b90-279b-45fb-b9ed-8f2c1ee27d3c",
+    "status": "active",
+    "createdAt": "2026-03-16T00:45:33.184Z",
+    "updatedAt": "2026-03-16T00:45:33.184Z"
+  },
+  {
+    "slug": "https://nzdkuqanqxuqixsmkrrd.supabase.co/storage/v1/object/public/website-assets/general/1773622004854-round.png",
+    "type": "media",
+    "entityId": "cms-upload",
+    "status": "active",
+    "meta": {
+      "filename": "round.png",
+      "directory": "general"
+    },
+    "createdAt": "2026-03-16T00:46:45.490Z",
+    "updatedAt": "2026-03-16T00:46:45.490Z"
+  },
+  {
+    "slug": "https://nzdkuqanqxuqixsmkrrd.supabase.co/storage/v1/object/public/website-assets/general/1773622465702-round.png",
+    "type": "media",
+    "entityId": "cms-upload",
+    "status": "active",
+    "meta": {
+      "filename": "round.png",
+      "directory": "general"
+    },
+    "createdAt": "2026-03-16T00:54:26.748Z",
+    "updatedAt": "2026-03-16T00:54:26.748Z"
+  },
+  {
+    "slug": "/diamonds/shape/cushion",
+    "type": "category",
+    "entityId": "77831ce6-f189-4057-9723-a7f6d987768d",
+    "status": "active",
+    "createdAt": "2026-03-16T00:56:16.740Z",
+    "updatedAt": "2026-03-16T00:56:16.740Z"
+  },
+  {
+    "slug": "https://nzdkuqanqxuqixsmkrrd.supabase.co/storage/v1/object/public/website-assets/general/1773622956982-round.png",
+    "type": "media",
+    "entityId": "cms-upload",
+    "status": "active",
+    "meta": {
+      "filename": "round.png",
+      "directory": "general"
+    },
+    "createdAt": "2026-03-16T01:02:37.747Z",
+    "updatedAt": "2026-03-16T01:02:37.747Z"
+  },
+  {
+    "slug": "/diamonds/shape/princess",
+    "type": "category",
+    "entityId": "cb0710fa-7c3d-40c8-8b92-4e98ffd8b746",
+    "status": "active",
+    "createdAt": "2026-03-16T01:07:03.765Z",
+    "updatedAt": "2026-03-16T01:07:03.765Z"
+  },
+  {
+    "slug": "/diamonds/shape/xs",
+    "type": "category",
+    "entityId": "0935dc30-c4a6-45a1-b7a7-1c8db4a8d563",
+    "status": "active",
+    "createdAt": "2026-03-16T01:07:33.296Z",
+    "updatedAt": "2026-03-16T01:07:33.296Z"
+  },
+  {
+    "slug": "https://nzdkuqanqxuqixsmkrrd.supabase.co/storage/v1/object/public/website-assets/general/1773623283265-round.png",
+    "type": "media",
+    "entityId": "cms-upload",
+    "status": "active",
+    "meta": {
+      "filename": "round.png",
+      "directory": "general"
+    },
+    "createdAt": "2026-03-16T01:08:03.963Z",
+    "updatedAt": "2026-03-16T01:08:03.963Z"
+  },
+  {
+    "slug": "/diamonds/shape/as",
+    "type": "category",
+    "entityId": "a0e681b2-eb2b-44c3-9d85-4d5f8ed075c5",
+    "status": "active",
+    "createdAt": "2026-03-16T01:11:28.647Z",
+    "updatedAt": "2026-03-16T01:11:28.647Z"
+  },
+  {
+    "slug": "https://nzdkuqanqxuqixsmkrrd.supabase.co/storage/v1/object/public/website-assets/general/1773623498826-round.png",
+    "type": "media",
+    "entityId": "cms-upload",
+    "status": "active",
+    "meta": {
+      "filename": "round.png",
+      "directory": "general"
+    },
+    "createdAt": "2026-03-16T01:11:39.500Z",
+    "updatedAt": "2026-03-16T01:11:39.500Z"
+  },
+  {
+    "slug": "/diamonds/shape/oval",
+    "type": "category",
+    "entityId": "ae6979ff-8162-406a-bc63-54cb6a20b60b",
+    "status": "active",
+    "createdAt": "2026-03-16T01:22:09.832Z",
+    "updatedAt": "2026-03-16T01:22:09.832Z"
+  }
+]

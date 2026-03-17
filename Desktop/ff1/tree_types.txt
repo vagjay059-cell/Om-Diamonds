@@ -1,0 +1,8 @@
+Folder PATH listing
+Volume serial number is 0000003B DE7B:12F7
+C:\USERS\ADMIN\DESKTOP\FF\TYPES
+    diamond.ts
+    index.ts
+    
+No subfolders exist 
+

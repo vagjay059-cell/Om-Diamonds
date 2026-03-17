@@ -1,0 +1,295 @@
+[
+  {
+    "id": "1",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Round",
+    "carat": 1.52,
+    "color": "E",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "price": 8950,
+    "sku": "RD-1520",
+    "lab": "GIA",
+    "is_featured": true
+  },
+  {
+    "id": "2",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Oval",
+    "carat": 2.01,
+    "color": "F",
+    "clarity": "VVS2",
+    "cut": "Excellent",
+    "price": 15400,
+    "sku": "OV-2010",
+    "lab": "IGI",
+    "is_featured": true
+  },
+  {
+    "id": "3",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Emerald",
+    "carat": 1.78,
+    "color": "G",
+    "clarity": "VS2",
+    "cut": "Excellent",
+    "price": 9800,
+    "sku": "EM-1780",
+    "lab": "GIA",
+    "is_featured": true
+  },
+  {
+    "id": "4",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Cushion",
+    "carat": 1.3,
+    "color": "D",
+    "clarity": "IF",
+    "cut": "Excellent",
+    "price": 11200,
+    "sku": "CU-1300",
+    "lab": "GIA",
+    "is_featured": true
+  },
+  {
+    "id": "5",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Radiant",
+    "carat": 2.25,
+    "color": "E",
+    "clarity": "VVS1",
+    "cut": "Excellent",
+    "price": 18900,
+    "sku": "RA-2250",
+    "lab": "GIA",
+    "is_featured": true
+  },
+  {
+    "id": "6",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Pear",
+    "carat": 1.1,
+    "color": "F",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "price": 6500,
+    "sku": "PE-1100",
+    "lab": "IGI",
+    "is_featured": true,
+    "slug": "",
+    "updated_at": "2026-03-15T17:47:37.799Z",
+    "tags": [],
+    "images": [
+      {
+        "url": "/uploads/diamonds/6/1773596856170-Whisk_9169f280a291ced9dea4ae0507aad522dr.jpeg",
+        "alt": "Diamond 6 image 1"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Princess",
+    "carat": 1.8,
+    "color": "G",
+    "clarity": "VVS2",
+    "cut": "Excellent",
+    "price": 12400,
+    "sku": "PR-1800",
+    "lab": "GIA",
+    "is_featured": true
+  },
+  {
+    "id": "8",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "shape": "Asscher",
+    "carat": 1.45,
+    "color": "D",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "price": 10100,
+    "sku": "AS-1450",
+    "lab": "GIA",
+    "is_featured": true
+  },
+  {
+    "id": "a224efe3-6b3b-4c39-a181-e545b0cd6ef2",
+    "sku": "D-1111",
+    "type": "test",
+    "category": [
+      "white",
+      "nwe1"
+    ],
+    "tags": [
+      "wwww"
+    ],
+    "created_at": "2026-03-14T20:01:21.278Z",
+    "updated_at": "2026-03-15T20:24:30.921Z",
+    "is_available": true,
+    "is_featured": false,
+    "shape": "round",
+    "carat": 1,
+    "color": "D",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "polish": "Excellent",
+    "symmetry": "Excellent",
+    "fluorescence": "None",
+    "lab": "Not Certified",
+    "price": 500,
+    "currency": "USD",
+    "images": [
+      {
+        "url": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773595478780-Whisk_5c9d561944263888d604110267b274a6eg.png",
+        "alt": "11124"
+      },
+      {
+        "url": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773596696793-Whisk_5c9d561944263888d604110267b274a6eg.png",
+        "alt": "Diamond a224efe3-6b3b-4c39-a181-e545b0cd6ef2 image 2"
+      },
+      {
+        "url": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773596697016-Whisk_6e28f6bea98e992a23e491de26262171dr.jpeg",
+        "alt": "Diamond a224efe3-6b3b-4c39-a181-e545b0cd6ef2 image 3"
+      },
+      {
+        "url": "/uploads/diamonds/a224efe3-6b3b-4c39-a181-e545b0cd6ef2/1773596697071-Whisk_c17fbf40526249880c3477c16092159fdr.jpeg",
+        "alt": "Diamond a224efe3-6b3b-4c39-a181-e545b0cd6ef2 image 4"
+      }
+    ],
+    "compare_at_price": 1500,
+    "certificate_number": "",
+    "video": "",
+    "table_pct": null,
+    "depth_pct": null,
+    "ratio": 0,
+    "title": "new1",
+    "canonical_url": "/diamonds/new1",
+    "diamond_description": "yhiii"
+  },
+  {
+    "id": "d947bfdb-1de6-4d1e-b97c-999021127acd",
+    "sku": "232323",
+    "created_at": "2026-03-15T18:14:17.904Z",
+    "updated_at": "2026-03-15T18:14:17.904Z",
+    "is_available": true,
+    "is_featured": false,
+    "shape": "round",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "carat": 1,
+    "color": "D",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "polish": "Excellent",
+    "symmetry": "Excellent",
+    "fluorescence": "None",
+    "lab": "GIA",
+    "price": 1502,
+    "currency": "USD",
+    "images": []
+  },
+  {
+    "id": "38c1d7d3-b64e-40ef-bb8c-5c2c051eb6d3",
+    "sku": "12221",
+    "created_at": "2026-03-15T18:15:10.421Z",
+    "updated_at": "2026-03-15T18:15:10.421Z",
+    "is_available": true,
+    "is_featured": false,
+    "shape": "round",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "carat": 1,
+    "color": "D",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "polish": "Excellent",
+    "symmetry": "Excellent",
+    "fluorescence": "None",
+    "lab": "GIA",
+    "price": 1200,
+    "currency": "USD",
+    "images": []
+  },
+  {
+    "id": "9eecd6ba-722f-4f62-88bf-4e6c974ebb00",
+    "sku": "1441",
+    "created_at": "2026-03-15T20:25:16.874Z",
+    "updated_at": "2026-03-15T20:31:01.318Z",
+    "is_available": true,
+    "is_featured": false,
+    "shape": "round",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "carat": 1,
+    "color": "D",
+    "clarity": "VS1",
+    "cut": "Excellent",
+    "polish": "Excellent",
+    "symmetry": "Excellent",
+    "fluorescence": "None",
+    "lab": "GIA",
+    "price": 1200,
+    "currency": "USD",
+    "images": [],
+    "title": "hiiiii",
+    "canonical_url": "/diamonds/hiiiii",
+    "diamond_description": "hiii"
+  },
+  {
+    "id": "adcaa94a-c434-4ca1-a3b7-4a630790358a",
+    "sku": "1562",
+    "created_at": "2026-03-15T20:32:10.844Z",
+    "updated_at": "2026-03-15T20:34:09.108Z",
+    "is_available": true,
+    "is_featured": false,
+    "shape": "round",
+    "type": "natural",
+    "category": [
+      "white"
+    ],
+    "carat": 1,
+    "color": "D",
+    "clarity": "FL",
+    "cut": "Excellent",
+    "polish": "Excellent",
+    "symmetry": "Excellent",
+    "fluorescence": "None",
+    "lab": "Not Certified",
+    "price": 100,
+    "currency": "USD",
+    "images": [],
+    "title": "1.00 Carat Round Diamond D Color FL Clarity",
+    "canonical_url": "/diamonds/1-00-carat-round-diamond-d-color-fl-clarity",
+    "diamond_description": "This exquisite 1.00 carat round cut diamond features an exceptional D color grade and FL clarity. Its excellent cut ensures maximum brilliance, fire, and scintillation, making it a perfect addition to a specialized diamond collection or portfilio. Verified by independent experts for ultimate peace of mind."
+  }
+]

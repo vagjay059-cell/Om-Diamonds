@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah M.",
+    "location": "New York, NY",
+    "rating": 5,
+    "text": "The diamond I received was absolutely breathtaking. The grading report matched perfectly and the entire experience — from browsing to delivery — was seamless and luxurious.",
+    "stone": "2.01ct Round, D/VS1"
+  },
+  {
+    "id": 2,
+    "name": "James K.",
+    "location": "London, UK",
+    "rating": 5,
+    "text": "I compared dozens of platforms before choosing OM Diamonds. The transparency, the real pricing, and the quality of the stone exceeded every expectation. My fiancée was speechless.",
+    "stone": "1.52ct Oval, F/VVS2"
+  },
+  {
+    "id": 3,
+    "name": "Priya S.",
+    "location": "San Francisco, CA",
+    "rating": 5,
+    "text": "The GIA certificate matched the stone exactly. Packaging was exquisite. The gemologist I spoke with took 45 minutes to answer all my questions. Real expertise, real care.",
+    "stone": "1.20ct Cushion, G/VS2"
+  },
+  {
+    "id": 4,
+    "name": "Michael R.",
+    "location": "Austin, TX",
+    "rating": 5,
+    "text": "Found the perfect diamond selection. The search filters made it so easy to find exactly what I was looking for. Highly recommend for any serious buyer.",
+    "stone": "1.80ct Radiant, E/VVS1"
+  },
+  {
+    "id": 5,
+    "name": "Elena V.",
+    "location": "Paris, France",
+    "rating": 5,
+    "text": "Exceptional quality and service. The diamond is even more beautiful in person than on the site. Shipping was fast, secure, and the presentation was flawless.",
+    "stone": "1.15ct Emerald, E/VS1"
+  },
+  {
+    "id": 6,
+    "name": "David L.",
+    "location": "Sydney, Australia",
+    "rating": 5,
+    "text": "Great experience buying such a significant piece online. The certification and transparent pricing gave me complete confidence in my investment.",
+    "stone": "2.50ct Round, G/VS1"
+  },
+  {
+    "id": 7,
+    "name": "Sophia T.",
+    "location": "Toronto, Canada",
+    "rating": 5,
+    "text": "Beautifully crafted and the service was beyond expectation. The diamond's fire is incredible. Thank you for making this moment so incredibly special.",
+    "stone": "1.05ct Pear, F/VVS1"
+  }
+]
